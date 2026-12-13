@@ -3,6 +3,14 @@
     <channel>
         <title>buddi</title>
         <item>
+            <title>0.2.54</title>
+            <pubDate>Mon, 14 Dec 2026 03:20:18 +1100</pubDate>
+            <sparkle:version>109</sparkle:version>
+            <sparkle:shortVersionString>0.2.54</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/vietairs/buddi-releases/releases/download/v0.2.54/buddi-0.2.54.dmg" length="11310717" type="application/octet-stream" sparkle:edSignature="ViHRK3SC2xo7mzereP9vsgPD2GTcDRWUsyI2PdMIjkZTxa1Axkh2gv9eDKypKnzsM3oPnBL6AwDdU2pNJCoQAA=="/>
+        </item>
+        <item>
             <title>0.2.53</title>
             <pubDate>Tue, 08 Dec 2026 16:01:17 +1100</pubDate>
             <sparkle:version>108</sparkle:version>
